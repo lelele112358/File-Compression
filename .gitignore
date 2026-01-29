@@ -1,0 +1,63 @@
+#***************************************************************
+# File: .gitignore
+# Description:
+#   Git ignore rules for a C project (macOS + VS Code).
+#***************************************************************
+
+# ----------------------------
+# Build outputs
+# ----------------------------
+build/
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+
+# ----------------------------
+# Executables (common names)
+# ----------------------------
+fcu
+a.out
+
+# ----------------------------
+# OS files (macOS)
+# ----------------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# ----------------------------
+# VS Code
+# ----------------------------
+.vscode/
+*.code-workspace
+
+# ----------------------------
+# Debug / profiling
+# ----------------------------
+*.dSYM/
+*.dSYM.zip
+*.dSYM.tar
+vgcore.*
+core
+core.*
+gmon.out
+
+# ----------------------------
+# Logs / temp
+# ----------------------------
+*.log
+*.tmp
+*.swp
+
+# ----------------------------
+# Project-specific outputs
+# ----------------------------
+*.huf
